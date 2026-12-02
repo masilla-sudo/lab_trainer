@@ -8,10 +8,6 @@ cmake_install.cmake
 Makefile
 compile_commands.json
 
-# Сгенерированные файлы программы
-logs/
-*.log
-
 # Объектные файлы и бинарники
 *.o
 *.obj
@@ -25,3 +21,12 @@ logs/
 .vscode/.browse.VC.db*
 .cache/
 .DS_Store
+
+# lab14_monitor: в src только исходники, сборка и логи не коммитятся
+lab14_monitor/src/*
+!lab14_monitor/src/*.cpp
+
+# НО: результаты лабораторной коммитим, включая логи монитора
+!lab14_monitor/results/
+!lab14_monitor/results/**
+/*.log
