@@ -1,0 +1,3 @@
+L1 D-Cache: 32 KB
+L2 Cache: 512 KB
+L3 Cache: 4096 KB

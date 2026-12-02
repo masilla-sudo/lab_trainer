@@ -1,0 +1,9 @@
+ID устройства | Производитель/Модель
+------------------------------------------------------------
+0000:05:00.3         | Linux 7.0.0-34-generic xhci-hcd xHCI Host Controller
+N/A                  | Genius Optical Mouse
+0001                 | Foxlink HP TrueVision HD Camera
+0000:05:00.3         | Linux 7.0.0-34-generic xhci-hcd xHCI Host Controller
+0000:05:00.4         | Linux 7.0.0-34-generic xhci-hcd xHCI Host Controller
+00e04c000001         | Realtek 802.11n WLAN Adapter
+0000:05:00.4         | Linux 7.0.0-34-generic xhci-hcd xHCI Host Controller

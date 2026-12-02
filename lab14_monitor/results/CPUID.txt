@@ -1,0 +1,3 @@
+Vendor: AuthenticAMD
+Model: AMD Ryzen 5 2500U with Radeon Vega Mobile Gfx  
+SSE3 support: Yes
