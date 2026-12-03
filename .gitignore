@@ -1,3 +1,4 @@
+cat > .gitignore <<'EOF'
 # Каталоги сборки CMake
 build/
 build-*/
@@ -11,6 +12,7 @@ compile_commands.json
 # Сгенерированные файлы программы
 logs/
 *.log
+!lab3_usb/results/*.log
 
 # Объектные файлы и бинарники
 *.o
@@ -25,3 +27,9 @@ logs/
 .vscode/.browse.VC.db*
 .cache/
 .DS_Store
+
+# ЛР3 (блок 2.3): USB — бинарники не храним, исходники и results коммитим
+lab3_usb/src/*
+!lab3_usb/src/*.cpp
+lab3_usb/bin/
+EOF

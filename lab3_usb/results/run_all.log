@@ -1,0 +1,78 @@
+
+=== [0] Окружение ===
+g++: g++ (Debian 12.2.0-14+deb12u1) 12.2.0
+
+=== [1] Сборка программ ===
+  ++ USB_Descriptors.cpp
+  ++ USB_Text.cpp
+  ++ USB_Filter.cpp
+  ++ USB_EndPoints_Scan.cpp
+  ++ USB_Bulk_Transfer.cpp
+  ++ USB_Async_Read.cpp
+  ++ USB_Thread_Read.cpp
+  ++ USB_Error_Handler.cpp
+  ++ USB_Controller.cpp
+  ++ USB_Controller_Monitor.cpp
+Сборка завершена без ошибок
+
+=== [2] USB_Descriptors — перечисление устройств ===
+VendorID: 0x1d6b | Class: 0x9
+VendorID: 0xbda | Class: 0xe0
+VendorID: 0x1d6b | Class: 0x9
+VendorID: 0x1d6b | Class: 0x9
+VendorID: 0x5c8 | Class: 0xef
+VendorID: 0x458 | Class: 0x0
+VendorID: 0x1d6b | Class: 0x9
+
+=== [3] USB_Text — производитель/модель/серийник ===
+Найдено USB устройств: 7
+
+ID 1d6b:3 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.4
+ID 0bda:b009 | Mfr: Realtek | Prod: 802.11n WLAN Adapter | SN: 00e04c000001
+ID 1d6b:2 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.4
+ID 1d6b:3 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.3
+ID 05c8:3c7 | Mfr: Foxlink | Prod: HP TrueVision HD Camera | SN: 0001
+ID 0458:3a | Mfr: Genius | Prod: Optical Mouse | SN: N/A
+ID 1d6b:2 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.3
+
+=== [4] USB_Filter — HID и Mass Storage ===
+[HID Устройство] 458:3a
+  Производитель: Genius
+  Модель: Optical Mouse
+
+=== [5] USB_EndPoints_Scan — поиск Bulk-точек ===
+Подходящие Bulk точки не найдены.
+
+=== [6] USB_Bulk_Transfer — запись/чтение ===
+
+=== [7] USB_Async_Read — асинхронный мониторинг (6 с) ===
+Запущен асинхронный мониторинг. Нажмите Ctrl+C для выхода...
+Ошибка трансфера: 2
+
+=== [8] USB_Thread_Read — фоновый поток (8 с) ===
+[USB Thread] Поток обработки событий запущен.[Main] Устройство открыто. Можно отправлять данные...
+
+[Main] Остановка системы...
+[USB Thread] Поток завершен.
+
+=== [9] USB_Error_Handler — hotplug и статусы трансферов (8 с) ===
+--- ПОДКЛЮЧЕНО НОВОЕ УСТРОЙСТВО ---
+Запущен асинхронный мониторинг. Нажмите Ctrl+C для выхода...
+Таймаут: Устройство не ответило вовремя.
+
+=== [10] USB_Controller — оригинальный шаблон (7 с) ===
+Данные отправлены
+Данные отправлены
+Данные отправлены
+Данные отправлены
+
+=== [11] USB_Controller_Monitor — основное задание (6 с) ===
+--- ПОДКЛЮЧЕНО НОВОЕ УСТРОЙСТВО ---
+[Monitor] Bulk-точки не найдены — устройство их не поддерживает
+[Monitor] Устройство 458:3a недоступно, ожидаю hotplug... (Ctrl+C для выхода)
+[Monitor] Bulk-точки не найдены — устройство их не поддерживает
+[Monitor] Устройство 458:3a недоступно, ожидаю hotplug... (Ctrl+C для выхода)
+[Monitor] Bulk-точки не найдены — устройство их не поддерживает
+[Monitor] Устройство 458:3a недоступно, ожидаю hotplug... (Ctrl+C для выхода)
+
+=== [12] Готово. Результаты сохранены в /workspaces/dispatcher_trainer/lab3_usb/results ===

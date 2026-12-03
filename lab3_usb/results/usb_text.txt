@@ -1,0 +1,9 @@
+Найдено USB устройств: 7
+
+ID 1d6b:3 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.4
+ID 0bda:b009 | Mfr: Realtek | Prod: 802.11n WLAN Adapter | SN: 00e04c000001
+ID 1d6b:2 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.4
+ID 1d6b:3 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.3
+ID 05c8:3c7 | Mfr: Foxlink | Prod: HP TrueVision HD Camera | SN: 0001
+ID 0458:3a | Mfr: Genius | Prod: Optical Mouse | SN: N/A
+ID 1d6b:2 | Mfr: Linux 7.0.0-34-generic xhci-hcd | Prod: xHCI Host Controller | SN: 0000:05:00.3
